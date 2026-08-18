@@ -1,0 +1,7 @@
+   streamlit
+   pandas
+   nltk
+   psutil
+   PyPDF2
+   python-docx
+   tqdm
