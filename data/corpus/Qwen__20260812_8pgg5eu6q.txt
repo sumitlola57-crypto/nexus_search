@@ -1,0 +1,5 @@
+BM25 Ranking Function. BM25 is a probabilistic ranking function used by many search
+engines. It extends tf-idf with term saturation, so repeated terms add less and less
+weight, and with document length normalization, so long documents are not unfairly
+rewarded. BM25 ranking with constants k1 and b gives strong results on many test
+collections.

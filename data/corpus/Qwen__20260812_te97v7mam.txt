@@ -1,0 +1,4 @@
+Neural Approaches to Search. Modern neural models transform queries and documents into
+dense vectors. A neural ranker scores the similarity between a query vector and a document
+vector. Neural search can match synonyms that never appear in the inverted dictionary, but
+neural models need large training collections.

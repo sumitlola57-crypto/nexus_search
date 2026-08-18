@@ -1,0 +1,4 @@
+Word Order Matters. In positional indexes the order of words is preserved. The sequence
+index inverted is the reverse of the famous phrase used in information retrieval textbooks.
+Positional postings allow the engine to reject documents where the words appear in the
+wrong order.

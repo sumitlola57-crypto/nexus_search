@@ -1,0 +1,3 @@
+Compressing Posting Lists. Large indexes compress their posting lists with variable byte
+codes or gamma codes. Compression lets the engine keep the dictionary and the postings in
+memory. A compressed index speeds up query evaluation because fewer bytes must be read.

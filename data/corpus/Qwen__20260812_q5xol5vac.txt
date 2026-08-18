@@ -1,0 +1,4 @@
+Evaluating Search Quality. Precision measures how many retrieved documents are relevant,
+and recall measures how many relevant documents were retrieved. Ranking quality is often
+measured with mean average precision. Good evaluation keeps a search engine improving
+over time.

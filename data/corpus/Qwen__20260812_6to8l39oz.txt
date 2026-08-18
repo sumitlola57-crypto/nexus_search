@@ -1,0 +1,5 @@
+Boolean Retrieval Operators. Boolean retrieval evaluates queries built from boolean
+operators such as AND, OR and NOT. Each term corresponds to a set of documents, and the
+boolean operators combine these sets. Boolean retrieval is the classic search model for
+legal and medical databases. Boolean operators are simple and precise, but boolean
+retrieval produces no ranking of the results.

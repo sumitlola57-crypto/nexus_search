@@ -1,0 +1,4 @@
+A Short History of Search. Early search systems used simple keyword matching and boolean
+logic. The web changed everything, forcing engines to index billions of pages. Modern
+engines combine inverted indexes, learned ranking, and massive distributed infrastructure
+to answer queries in milliseconds.

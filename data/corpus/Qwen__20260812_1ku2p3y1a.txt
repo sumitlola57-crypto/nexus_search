@@ -1,0 +1,4 @@
+Introduction to Search Engines. A search engine helps users find information on the web.
+The heart of every search engine is the inverted index, which maps each term to the
+documents that contain it. Queries are parsed, matched against the index, and the best
+documents are returned in ranked order.

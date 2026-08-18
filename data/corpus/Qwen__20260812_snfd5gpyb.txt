@@ -1,0 +1,4 @@
+Web Search Architecture. A web search engine starts with a crawler that fetches pages
+across the web. The parser extracts clean text, the tokenizer produces terms, and the
+indexer builds the dictionary. Millions of web queries are served every day from the
+resulting index.

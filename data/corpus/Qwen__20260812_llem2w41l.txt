@@ -1,0 +1,5 @@
+The Inverted Index. An inverted index is a map from terms to the documents containing
+those terms. Building the inverted index requires tokenization, normalization, and posting
+list construction. Because the inverted index allows direct lookup of any term, the
+inverted index is the fastest way to answer a boolean query. Every large search engine
+relies on an inverted index.
