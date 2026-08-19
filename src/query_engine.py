@@ -61,10 +61,18 @@ class QueryEngine:
             # BM25 IDF
             idf = math.log((self.doc_count - df + 0.5) / (df + 0.5) + 1)
 
-            for doc_id, tf in posting_list:
+            for item in posting_list:
+                # Handle both [doc_id, tf] pairs and simple [doc_id] lists
+                if isinstance(item, (list, tuple)):
+                    doc_id, tf = item
+                else:
+                    doc_id = item
+                    tf = 1  # Default frequency if not stored
+                
                 doc_len = self.doc_lengths[doc_id]
-                # BM25 TF
+                # BM25 TF calculation
                 tf_norm = (tf * (self.k1 + 1)) / (tf + self.k1 * (1 - self.b + self.b * (doc_len / self.avgdl)))
+                
                 score = idf * tf_norm
                 
                 if doc_id in scores:
